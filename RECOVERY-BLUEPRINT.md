@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-11-14 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-11-21 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,12 +317,12 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-11-07** — 09:02 — Weekly recovery blueprint refresh (cron 3105e97c): Ran `scripts/recovery-blueprint-refresh.sh` — exit 0. Header timestamp -> 2026-11-07 (Sat) ~09:02 UTC, §9 digest rebuilt with 7 entries (2026-10-31..2026-11-06). Synced to `recover
-- **2026-11-10** — Elite Dangerous - system colonisation tools and rules (Craig, #gaming 19:59): **Question:** resources/tools for which systems are suitable for colonisation, map form or list.
-- **2026-11-11** — Conversation Summary: assistant: "The pin is confirmed: Immich’s `postgres:14-vectorchord...@sha256:bcf...` must remain unchanged. I’m treating that as a hard constraint and checking the upgrade procedu
-- **2026-11-11** — OpenClaw upgrade path check (21:10, Craig asked in #general) <!-- project: path:/home/nortski101/.openclaw/workspace -->: Checked only - NOT upgraded. Upgrade run was left for Craig to authorise.
-- **2026-11-12** — A1 purchase: Craig bought a **Bambu Lab A1** — **£280 with a voucher**. He previously owned an **AnkerMake M5C**.
-- **2026-11-13** — TACbot notes (appended ~09:10): ```
+- **2026-11-14** — Weekly recovery blueprint refresh (cron 3105e97c): - Ran `scripts/recovery-blueprint-refresh.sh` at 09:02 UTC, Sat 14 Nov 2026.
+- **2026-11-16** — Conversation Summary: assistant: "Let me research all three properly, with the NAS's 2.5GbE needs in mind."
+- **2026-11-16** — #tech silent + dry-streak diagnosis (15:20) <!-- project: path:/home/nortski101/.openclaw/workspace -->: Craig reported: no response in #tech, 6-13 min replies with only an eye emoji + "TACbot is typing", and a dry/lack-of-character streak vs September. Also: he has started using Chat
+- **2026-11-17** — Core risk register: dead click targets were a Server Component limitation: - Tyto alba reported that clicking a risk in Core did nothing, and the `+ Add Risk` button did nothing.
+- **2026-11-18** — (no heading): 
+- **2026-11-20** — Cron health: all real jobs green: 13 jobs, every real job `ok` with `consecutiveErrors: 0`. Only `zz-alert-path-test` shows errors — that job exists to exercise the failure-alert path, so its errors are the point, 
 
 ---
 
