@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-11-21 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-11-27 (Fri) ~12:38 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,12 +317,11 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-11-14** — Weekly recovery blueprint refresh (cron 3105e97c): - Ran `scripts/recovery-blueprint-refresh.sh` at 09:02 UTC, Sat 14 Nov 2026.
-- **2026-11-16** — Conversation Summary: assistant: "Let me research all three properly, with the NAS's 2.5GbE needs in mind."
-- **2026-11-16** — #tech silent + dry-streak diagnosis (15:20) <!-- project: path:/home/nortski101/.openclaw/workspace -->: Craig reported: no response in #tech, 6-13 min replies with only an eye emoji + "TACbot is typing", and a dry/lack-of-character streak vs September. Also: he has started using Chat
-- **2026-11-17** — Core risk register: dead click targets were a Server Component limitation: - Tyto alba reported that clicking a risk in Core did nothing, and the `+ Add Risk` button did nothing.
-- **2026-11-18** — (no heading): 
 - **2026-11-20** — Cron health: all real jobs green: 13 jobs, every real job `ok` with `consecutiveErrors: 0`. Only `zz-alert-path-test` shows errors — that job exists to exercise the failure-alert path, so its errors are the point, 
+- **2026-11-21** — Recovery blueprint weekly refresh — GitHub push blocked by expired PAT (09:00 cron): - Script `scripts/recovery-blueprint-refresh.sh` ran, exited **4** (git push failed).
+- **2026-11-23** — Star Citizen utility comparison (session carried over from 2026-11-14): Work completed earlier: Anvil Liberator vs Aegis Idris-P vs Crusader A2 Hercules, compared on **utility only** (Craig explicitly said not value). Full research notes, verified metr
+- **2026-11-25** — CORE: login screen rolled back, Friday agenda set: Worked with Tyto alba (Craig unavailable). Local CORE at http://localhost:4040.
+- **2026-11-27** — Gateway service definition: Delegate + PATH + TMPDIR fix (2026-11-27): The 11.10 upgrade warned that the installer could not reconcile the Gateway systemd
 
 ---
 
