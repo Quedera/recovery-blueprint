@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-12-05 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-12-05 (Sat) ~09:04 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -321,6 +321,7 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 - **2026-12-02** — NAS migration timeline update + WOL hardening (2026-12-02): Craig confirmed: UGREEN DXP4800 Plus delivered to his PARENTS' house.
 - **2026-12-03** — OpenClaw 2026.12.1 upgrade scheduled for Fri 4 Dec 08:30 (2026-12-03): Craig asked to upgrade "tomorrow (Friday) at 0830". Scheduled as a one-shot automation.
 - **2026-12-04** — Weekly status report run (cron team-weekly-status, 09:00): - Built per `reports/weekly-status.md` template. Sections: links, this week, decisions by
+- **2026-12-05** — Recovery blueprint weekly refresh — GitHub PAT expired (2026-12-05 09:02): Ran `scripts/recovery-blueprint-refresh.sh` (cron `recovery-blueprint-weekly-refresh`).
 
 ---
 
