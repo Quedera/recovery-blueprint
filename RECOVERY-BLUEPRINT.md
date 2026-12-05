@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-11-28 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-12-05 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,10 +317,10 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-11-21** — Recovery blueprint weekly refresh — GitHub push blocked by expired PAT (09:00 cron): - Script `scripts/recovery-blueprint-refresh.sh` ran, exited **4** (git push failed).
-- **2026-11-23** — Star Citizen utility comparison (session carried over from 2026-11-14): Work completed earlier: Anvil Liberator vs Aegis Idris-P vs Crusader A2 Hercules, compared on **utility only** (Craig explicitly said not value). Full research notes, verified metr
-- **2026-11-25** — CORE: login screen rolled back, Friday agenda set: Worked with Tyto alba (Craig unavailable). Local CORE at http://localhost:4040.
-- **2026-11-27** — Gateway service definition: Delegate + PATH + TMPDIR fix (2026-11-27): The 11.10 upgrade warned that the installer could not reconcile the Gateway systemd
+- **2026-12-01** — P2S PURCHASED — digest job CANCELLED (2026-12-01 10:09): Craig ordered the **Bambu Lab P2S** (bare, £380 with voucher). **"we have the p2s on the way."**
+- **2026-12-02** — NAS migration timeline update + WOL hardening (2026-12-02): Craig confirmed: UGREEN DXP4800 Plus delivered to his PARENTS' house.
+- **2026-12-03** — OpenClaw 2026.12.1 upgrade scheduled for Fri 4 Dec 08:30 (2026-12-03): Craig asked to upgrade "tomorrow (Friday) at 0830". Scheduled as a one-shot automation.
+- **2026-12-04** — Weekly status report run (cron team-weekly-status, 09:00): - Built per `reports/weekly-status.md` template. Sections: links, this week, decisions by
 
 ---
 
