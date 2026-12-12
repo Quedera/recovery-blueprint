@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-12-05 (Sat) ~09:04 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-12-12 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,11 +317,10 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-12-01** — P2S PURCHASED — digest job CANCELLED (2026-12-01 10:09): Craig ordered the **Bambu Lab P2S** (bare, £380 with voucher). **"we have the p2s on the way."**
-- **2026-12-02** — NAS migration timeline update + WOL hardening (2026-12-02): Craig confirmed: UGREEN DXP4800 Plus delivered to his PARENTS' house.
-- **2026-12-03** — OpenClaw 2026.12.1 upgrade scheduled for Fri 4 Dec 08:30 (2026-12-03): Craig asked to upgrade "tomorrow (Friday) at 0830". Scheduled as a one-shot automation.
-- **2026-12-04** — Weekly status report run (cron team-weekly-status, 09:00): - Built per `reports/weekly-status.md` template. Sections: links, this week, decisions by
 - **2026-12-05** — Recovery blueprint weekly refresh — GitHub PAT expired (2026-12-05 09:02): Ran `scripts/recovery-blueprint-refresh.sh` (cron `recovery-blueprint-weekly-refresh`).
+- **2026-12-08** — 08:20-08:35 - NAS backup FAILED alert: root cause is TWO separate issues: Craig forwarded the 'NAS backup FAILED at openclaw130 (6 upload(s) failed)' email.
+- **2026-12-09** — B2 offsite leg has been silently missing days (diagnosed 2026-12-09 12:07): Craig will sort the GitHub PAT tonight - Friday 11 Dec 02:00 sync is covered.
+- **2026-12-11** — GitHub PAT: the file Craig saved is EMPTY (2026-12-11 12:40): Craig put the new PAT at `\\NortskiDS\TACbotAI\secrets\githubpat`, file `111226.txt`.
 
 ---
 
