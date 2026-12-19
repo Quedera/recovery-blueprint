@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-12-12 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-12-19 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,10 +317,13 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-12-05** — Recovery blueprint weekly refresh — GitHub PAT expired (2026-12-05 09:02): Ran `scripts/recovery-blueprint-refresh.sh` (cron `recovery-blueprint-weekly-refresh`).
-- **2026-12-08** — 08:20-08:35 - NAS backup FAILED alert: root cause is TWO separate issues: Craig forwarded the 'NAS backup FAILED at openclaw130 (6 upload(s) failed)' email.
-- **2026-12-09** — B2 offsite leg has been silently missing days (diagnosed 2026-12-09 12:07): Craig will sort the GitHub PAT tonight - Friday 11 Dec 02:00 sync is covered.
-- **2026-12-11** — GitHub PAT: the file Craig saved is EMPTY (2026-12-11 12:40): Craig put the new PAT at `\\NortskiDS\TACbotAI\secrets\githubpat`, file `111226.txt`.
+- **2026-12-12** — Weekly recovery blueprint refresh — Sat 2026-12-12 09:02: - Script `scripts/recovery-blueprint-refresh.sh` exit 0.
+- **2026-12-13** — 00:45 NAS migration copy progress (cron): - No copy services loaded, no copy processes running (only long-lived read-only rclone mount of UGREEN:Photo).
+- **2026-12-14** — 06:31 (14 Dec) - MUSIC COPY COMPLETE and VERIFIED: `UGREEN:SAMSUNG` -> `UGREEN:Music` finished at 06:31:25, RCLONE_EXIT=0, 0 errors.
+- **2026-12-15** — 15 Dec 09:45 - Craig asks: break the Synology RAID now, or wait until the 22nd?: 1. **Pool 2 does not exist.** The UGREEN has ONE pool (Pool 1, IronWolf 4TB pair).
+- **2026-12-17** — 17 Dec 09:10 - Craig flying to Bratislava 13:30 today, home late Mon 21 Dec: **PROVEN (copy window closed clean):**
+- **2026-12-18** — 2026-12-18 09:00 - QUEDERA weekly status (cron team-weekly-status), week ending 2026-12-18: Key finding: the job ANNOUNCES to #service-transition-duet - Craig's DUET product channel -
+- **2026-12-19** — NAS read-only health check (08:03): - UGREEN 192.168.0.10: reachable, 0% loss
 
 ---
 
