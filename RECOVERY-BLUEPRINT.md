@@ -2,7 +2,7 @@
 
 **Purpose:** Self-contained context for a fresh TACbot instance. If the OpenClaw 2026.7.1 → 2026.8.1 upgrade wipes memory, paste this back at me and I can recover in one read.
 
-**Snapshot:** 2026-12-19 (Sat) ~09:06 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
+**Snapshot:** 2026-12-26 (Sat) ~09:02 UTC · **OpenClaw:** 2026.7.1 → targeting 2026.8.1 stable on npm · **Owner:** Craig ("Nortski101", `675635027999981568`)
 
 ---
 
@@ -317,13 +317,13 @@ Run in order, any failure means upgrade didn't restore cleanly → fall back to 
 
 ## 9. Last 7 days context (skip if MEMORY.md intact)
 
-- **2026-12-12** — Weekly recovery blueprint refresh — Sat 2026-12-12 09:02: - Script `scripts/recovery-blueprint-refresh.sh` exit 0.
-- **2026-12-13** — 00:45 NAS migration copy progress (cron): - No copy services loaded, no copy processes running (only long-lived read-only rclone mount of UGREEN:Photo).
-- **2026-12-14** — 06:31 (14 Dec) - MUSIC COPY COMPLETE and VERIFIED: `UGREEN:SAMSUNG` -> `UGREEN:Music` finished at 06:31:25, RCLONE_EXIT=0, 0 errors.
-- **2026-12-15** — 15 Dec 09:45 - Craig asks: break the Synology RAID now, or wait until the 22nd?: 1. **Pool 2 does not exist.** The UGREEN has ONE pool (Pool 1, IronWolf 4TB pair).
-- **2026-12-17** — 17 Dec 09:10 - Craig flying to Bratislava 13:30 today, home late Mon 21 Dec: **PROVEN (copy window closed clean):**
-- **2026-12-18** — 2026-12-18 09:00 - QUEDERA weekly status (cron team-weekly-status), week ending 2026-12-18: Key finding: the job ANNOUNCES to #service-transition-duet - Craig's DUET product channel -
 - **2026-12-19** — NAS read-only health check (08:03): - UGREEN 192.168.0.10: reachable, 0% loss
+- **2026-12-20** — NAS read-only health check (cron, 20 Dec 2026 23:03): UGREEN reachable (0% loss), Immich HTTP 200, ugreen-photos-mount.service active, photos-root readable, UGREEN:Photo rclone mount read-only present. FLAG unchanged: second rclone mo
+- **2026-12-21** — Docker 10 outdated containers - risk assessment (2026-12-21 10:25): Craig asked: "Is it worth looking updating the 10??"
+- **2026-12-22** — NAS read-only health check (cron, 01:03 Europe/London): - UGREEN 192.168.0.10 reachable, 0% packet loss.
+- **2026-12-23** — Video copy complete + Bodza status (23 Dec morning): - **Video copy DONE**: 5,049 files, 1.858 TiB (2,041,442,566,582 bytes), 19h26m16s, zero errors, `RCLONE_EXIT=0`. Last file landed 07:22 on 23 Dec. `copy-video.service` inactive.
+- **2026-12-24** — UGREEN Pool 2 — third disk being added (24 Dec 09:35): Craig is out; the 3rd disk is physically in the UGREEN and being added to **Pool 2** as a
+- **2026-12-25** — (no heading): 
 
 ---
 
